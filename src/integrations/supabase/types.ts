@@ -28,6 +28,7 @@ export type Database = {
           trial_days: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           accepted_at?: string | null
           accepted_user_id?: string | null
@@ -64,6 +65,7 @@ export type Database = {
           reason: string | null
           target_user_id: string
         }
+        ComputedFields: never
         Insert: {
           admin_user_id: string
           created_at?: string
@@ -90,6 +92,7 @@ export type Database = {
           rating: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           agent_id: string
           conversation_id?: string | null
@@ -130,7 +133,7 @@ export type Database = {
           access_token: string
           agent_id: string
           booking_buffer_minutes: number
-          business_hours: Json
+          business_hours: NonNullable<Json>
           calendar_id: string
           calendar_name: string | null
           created_at: string
@@ -145,11 +148,12 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           access_token: string
           agent_id: string
           booking_buffer_minutes?: number
-          business_hours?: Json
+          business_hours?: NonNullable<Json>
           calendar_id?: string
           calendar_name?: string | null
           created_at?: string
@@ -168,7 +172,7 @@ export type Database = {
           access_token?: string
           agent_id?: string
           booking_buffer_minutes?: number
-          business_hours?: Json
+          business_hours?: NonNullable<Json>
           calendar_id?: string
           calendar_name?: string | null
           created_at?: string
@@ -190,7 +194,7 @@ export type Database = {
           access_token: string
           agent_id: string
           booking_buffer_minutes: number
-          business_hours: Json
+          business_hours: NonNullable<Json>
           calendar_id: string
           calendar_name: string | null
           created_at: string
@@ -206,11 +210,12 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           access_token: string
           agent_id: string
           booking_buffer_minutes?: number
-          business_hours?: Json
+          business_hours?: NonNullable<Json>
           calendar_id?: string
           calendar_name?: string | null
           created_at?: string
@@ -230,7 +235,7 @@ export type Database = {
           access_token?: string
           agent_id?: string
           booking_buffer_minutes?: number
-          business_hours?: Json
+          business_hours?: NonNullable<Json>
           calendar_id?: string
           calendar_name?: string | null
           created_at?: string
@@ -270,7 +275,7 @@ export type Database = {
           emergency_number: string | null
           escalation_triggers: string | null
           faqs: string | null
-          faqs_structured: Json
+          faqs_structured: NonNullable<Json>
           farewell_message: string | null
           greeting_message: string | null
           id: string
@@ -284,7 +289,7 @@ export type Database = {
           owner_forward_phone: string | null
           pricing_notes: string | null
           primary_goal: string | null
-          scenarios: Json
+          scenarios: NonNullable<Json>
           services: string | null
           sms_followup_enabled: boolean
           source_url: string | null
@@ -297,6 +302,7 @@ export type Database = {
           widget_instructions: string | null
           widget_position: string
         }
+        ComputedFields: never
         Insert: {
           answer_mode?: string
           assistant_name?: string | null
@@ -310,7 +316,7 @@ export type Database = {
           emergency_number?: string | null
           escalation_triggers?: string | null
           faqs?: string | null
-          faqs_structured?: Json
+          faqs_structured?: NonNullable<Json>
           farewell_message?: string | null
           greeting_message?: string | null
           id?: string
@@ -324,7 +330,7 @@ export type Database = {
           owner_forward_phone?: string | null
           pricing_notes?: string | null
           primary_goal?: string | null
-          scenarios?: Json
+          scenarios?: NonNullable<Json>
           services?: string | null
           sms_followup_enabled?: boolean
           source_url?: string | null
@@ -350,7 +356,7 @@ export type Database = {
           emergency_number?: string | null
           escalation_triggers?: string | null
           faqs?: string | null
-          faqs_structured?: Json
+          faqs_structured?: NonNullable<Json>
           farewell_message?: string | null
           greeting_message?: string | null
           id?: string
@@ -364,7 +370,7 @@ export type Database = {
           owner_forward_phone?: string | null
           pricing_notes?: string | null
           primary_goal?: string | null
-          scenarios?: Json
+          scenarios?: NonNullable<Json>
           services?: string | null
           sms_followup_enabled?: boolean
           source_url?: string | null
@@ -388,6 +394,7 @@ export type Database = {
           reason: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           agent_id?: string | null
           created_at?: string
@@ -428,6 +435,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           agent_id: string
           conversation_id?: string | null
@@ -485,6 +493,7 @@ export type Database = {
           reserved_seconds: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           actual_seconds?: number | null
           call_key: string
@@ -528,6 +537,7 @@ export type Database = {
           user_id: string
           widget_conversation_id: string | null
         }
+        ComputedFields: never
         Insert: {
           agent_id?: string | null
           ai_summary?: string | null
@@ -583,6 +593,7 @@ export type Database = {
           name: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           name: string
@@ -602,6 +613,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           elevenlabs_conversation_id: string
@@ -622,6 +634,7 @@ export type Database = {
           elevenlabs_conversation_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           deleted_at?: string
           elevenlabs_conversation_id: string
@@ -641,6 +654,7 @@ export type Database = {
           to_number: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -666,6 +680,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -698,6 +713,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -726,6 +742,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -758,6 +775,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           agent_id?: string | null
@@ -807,6 +825,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           conversation_id: string
@@ -842,6 +861,7 @@ export type Database = {
           used_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -863,7 +883,7 @@ export type Database = {
       phone_numbers: {
         Row: {
           agent_id: string | null
-          capabilities: Json
+          capabilities: NonNullable<Json>
           country: string
           created_at: string
           elevenlabs_phone_number_id: string | null
@@ -879,9 +899,10 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           agent_id?: string | null
-          capabilities?: Json
+          capabilities?: NonNullable<Json>
           country?: string
           created_at?: string
           elevenlabs_phone_number_id?: string | null
@@ -899,7 +920,7 @@ export type Database = {
         }
         Update: {
           agent_id?: string | null
-          capabilities?: Json
+          capabilities?: NonNullable<Json>
           country?: string
           created_at?: string
           elevenlabs_phone_number_id?: string | null
@@ -940,6 +961,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           billing_status?: string
           created_at?: string
@@ -976,6 +998,7 @@ export type Database = {
           key: string
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           count?: number
           key: string
@@ -1004,6 +1027,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cancel_at_period_end?: boolean | null
           created_at?: string
@@ -1044,6 +1068,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -1069,6 +1094,7 @@ export type Database = {
           sender_role: string
           ticket_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -1110,6 +1136,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           admin_notes?: string | null
           assigned_to?: string | null
@@ -1147,6 +1174,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1168,6 +1196,7 @@ export type Database = {
           text: string
           voice_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id: string
@@ -1188,18 +1217,19 @@ export type Database = {
           elevenlabs_agent_id: string | null
           elevenlabs_conversation_id: string | null
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           reason: string
           replay_result: string | null
           replayed_at: string | null
           source: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           elevenlabs_agent_id?: string | null
           elevenlabs_conversation_id?: string | null
           id?: string
-          payload: Json
+          payload: NonNullable<Json>
           reason: string
           replay_result?: string | null
           replayed_at?: string | null
@@ -1210,7 +1240,7 @@ export type Database = {
           elevenlabs_agent_id?: string | null
           elevenlabs_conversation_id?: string | null
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           reason?: string
           replay_result?: string | null
           replayed_at?: string | null
@@ -1232,6 +1262,7 @@ export type Database = {
           visitor_email: string | null
           visitor_name: string | null
         }
+        ComputedFields: never
         Insert: {
           agent_id: string
           created_at?: string
@@ -1276,6 +1307,7 @@ export type Database = {
           id: string
           role: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           conversation_id: string
@@ -1317,7 +1349,10 @@ export type Database = {
         Args: { message_id: number; queue_name: string }
         Returns: boolean
       }
-      email_queue_dispatch: { Args: never; Returns: undefined }
+      email_queue_dispatch: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       enqueue_email: {
         Args: { payload: Json; queue_name: string }
         Returns: number
