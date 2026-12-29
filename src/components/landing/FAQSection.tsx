@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "Is there a contract?",
-    a: "Essential is $79/month with 200 call minutes and up to 3 scenarios. Elite is $139/month with 750 call minutes, unlimited scenarios and instant human transfer. Both include a 7-day free trial. Cancel anytime.",
+    a: "Essential is $79/month with 200 call minutes and up to 3 scenarios. Elite is $139/month with 750 call minutes, unlimited scenarios and instant human transfer. Both include a 30-day free trial. Cancel anytime.",
   },
   {
     q: "What's your refund policy?",

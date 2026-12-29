@@ -30,13 +30,13 @@ export const Route = createFileRoute("/pricing")({
       {
         name: "description",
         content:
-          "Essential $79/month with 200 call minutes; Elite $139/month with 750 call minutes. Both include a 7-day free trial.",
+          "Essential $79/month with 200 call minutes; Elite $139/month with 750 call minutes. Both include a 30-day free trial.",
       },
       { property: "og:title", content: "Pricing — Ask Janice" },
       {
         property: "og:description",
         content:
-          "Essential $79/month with 200 call minutes; Elite $139/month with 750 call minutes. Both include a 7-day free trial.",
+          "Essential $79/month with 200 call minutes; Elite $139/month with 750 call minutes. Both include a 30-day free trial.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

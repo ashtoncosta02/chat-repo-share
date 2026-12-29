@@ -1,4 +1,4 @@
-export const TRIAL_DAYS = 7;
+export const TRIAL_DAYS = 30;
 export const PLANS = {
   essential_monthly: { name: "Essential", monthlyPrice: 79, callMinutes: 200, scenarioLimit: 3, humanTransfer: false, futureEmail: false },
   elite_monthly: { name: "Elite", monthlyPrice: 139, callMinutes: 750, scenarioLimit: null, humanTransfer: true, futureEmail: true },

@@ -9,6 +9,7 @@ import { StripeEmbeddedCheckout } from "@/components/StripeEmbeddedCheckout";
 import { PlanOptions } from "@/components/PlanOptions";
 import { ELITE_PRICE_ID } from "@/lib/stripe";
 import { clearPlanChoice } from "@/lib/plan-choice";
+import { TRIAL_DAYS } from "@/lib/plans";
 
 
 /**
@@ -68,7 +69,7 @@ export function SubscriptionGate({
   if (subLoading || profileLoading || !profile) return <>{children}</>;
   if (isActive) return <>{children}</>;
 
-  // Brand-new self-signup: card on file required before the 7-day trial starts.
+  // Brand-new self-signup: card on file required before the free trial starts.
   if (
     !subscription &&
     !profile.trial_unlimited &&
@@ -81,11 +82,11 @@ export function SubscriptionGate({
             <Sparkles className="h-5 w-5 text-gold-foreground" />
           </div>
           <h1 className="mt-5 font-display text-2xl font-bold text-foreground">
-            Start your 7-day free trial
+            Start your {TRIAL_DAYS}-day free trial
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
             Add a card to switch your receptionist on. You won't be charged today — your first
-            payment happens after 7 days: $79/mo for Essential or $139/mo for Elite, and you can cancel any time before then.
+            payment happens after {TRIAL_DAYS} days: $79/mo for Essential or $139/mo for Elite, and you can cancel any time before then.
           </p>
         </div>
         <div className="mt-8">

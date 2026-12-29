@@ -13,7 +13,7 @@ export const Route = createFileRoute("/app/activate")({
       { title: "Activate Janice — Ask Janice app" },
       { name: "description", content: "Choose Essential at $79/month or Elite at $139/month for your Ask Janice AI Receptionist." },
       { property: "og:title", content: "Activate Janice — Ask Janice app" },
-      { property: "og:description", content: "Essential and Elite plans, both with a 7-day free trial." },
+      { property: "og:description", content: "Essential and Elite plans, both with a 30-day free trial." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex" },
@@ -49,7 +49,7 @@ function ActivateStep() {
           Janice is ready for {business}
         </h1>
         <p className="mt-3 text-muted-foreground">
-          In the finished app, this is where Janice goes live and your 7-day
+          In the finished app, this is where Janice goes live and your 30-day
           free trial begins. This screen is a design preview, so nothing has
           been activated or charged.
         </p>
@@ -70,7 +70,7 @@ function ActivateStep() {
         Activate Janice
       </h1>
       <p className="mt-2 text-muted-foreground">
-        Two plans. Both include a 7-day free trial — cancel
+        Two plans. Both include a 30-day free trial — cancel
         anytime.
       </p>
 

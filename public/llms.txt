@@ -2,7 +2,7 @@
 
 > Ask Janice is an AI receptionist for local businesses. It answers your calls 24/7, captures every lead, and books appointments straight into your calendar.
 
-Ask Janice also includes a live chat bot for your website, SMS follow-up, and calendar booking. Two plans, both with a 7-day free trial and no contracts:
+Ask Janice also includes a live chat bot for your website, SMS follow-up, and calendar booking. Two plans, both with a 30-day free trial and no contracts:
 
 - Essential — $79/month, includes 200 call minutes per month and up to 3 call scenarios.
 - Elite — $139/month, includes 750 call minutes per month, unlimited scenarios, and call transfers to a person.
@@ -10,7 +10,7 @@ Ask Janice also includes a live chat bot for your website, SMS follow-up, and ca
 ## Pages
 
 - [Home](/): What Ask Janice does, how it works, and customer use cases.
-- [Pricing](/pricing): Essential ($79/month, 200 call minutes) and Elite ($139/month, 750 call minutes), each with a 7-day free trial.
+- [Pricing](/pricing): Essential ($79/month, 200 call minutes) and Elite ($139/month, 750 call minutes), each with a 30-day free trial.
 - [Privacy Policy](/privacy): How Ask Janice collects, uses, and protects data.
 - [Terms of Service](/terms): Terms for using Ask Janice.
 - [Refund Policy](/refund-policy): Refund details.

@@ -15,3 +15,5 @@
 - [x] Report the first paid charge after a free trial to Meta — DEFERRED by owner (Nov 20): StartTrial is the primary campaign conversion.
 - [x] Remove Sonia's test-mode trials and test accounts (Nov 20).
 - [ ] Confirm Meta receives StartTrial from askjanice.net — DEFERRED by owner (Nov 20): no test signup with a real card; verification waits for the first genuine customer trial. askjanice.net and www.askjanice.net still need adding to Meta's allowed domains.
+- [x] Free trial is 30 days instead of 7 for new trials on both plans (Dec 29, Ashton).
+- [ ] After the 30-day trial is published: change "7-day" to "30-day" in Ask Janice's own receptionist (pricing notes and one scenario) and save so phone answers update. Held until publish so callers aren't promised 30 days while the live site still gives 7.

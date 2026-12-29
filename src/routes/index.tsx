@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Janice answers your business calls 24/7, captures every lead, and books appointments into your calendar. Essential $79/month or Elite $139/month, with a 7-day free trial.",
+          "Janice answers your business calls 24/7, captures every lead, and books appointments into your calendar. Essential $79/month or Elite $139/month, with a 30-day free trial.",
       },
       { property: "og:title", content: "Ask Janice — The AI Receptionist That Never Sleeps" },
       {
